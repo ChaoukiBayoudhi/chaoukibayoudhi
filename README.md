@@ -1,8 +1,8 @@
 # Hi, I'm Chaouki Bayoudhi 👋
 
-**Computer Science Teacher at ISG Tunis (since 2003) · PhD student in supply-chain scheduling optimization (SMART Lab) · Secure software & applied AI**
+**Computer Science Teacher at ISG Tunis (since 2003) · Research in supply-chain scheduling optimization (SMART Lab) · Secure software & applied AI**
 
-🔬 **Research:** integrated production & distribution scheduling for sustainable supply chains, using metaheuristics + machine learning
+🔬 **Research:** operations research, on supply-chain scheduling (SMART Lab, ISG Tunis)
 🤖 **Applied AI:** LLM agents · RAG · Model Context Protocol (MCP) · LangGraph
 🛡️ **Secure engineering:** JWT · OAuth 2.1 · MFA/WebAuthn · OWASP · CTF organizer @ Securinets ISG
 🧰 **Stack:** Python · Java · Django/DRF · Angular · Flutter · PostgreSQL · Docker · GitHub Actions
@@ -20,7 +20,7 @@ Reference implementations I build for teaching and experimentation, not commerci
 ---
 
 ### 🧭 Research Interests
-Integrated production & distribution scheduling · sustainable supply chain coordination · metaheuristic optimization · machine learning for optimization · secure AI-assisted software engineering
+Supply-chain scheduling · optimization · secure AI-assisted software engineering
 
 ### 📊 GitHub
 ![Chaouki's GitHub stats](https://github-readme-stats.vercel.app/api?username=ChaoukiBayoudhi&show_icons=true&hide_border=true)
