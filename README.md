@@ -30,6 +30,7 @@ Supply-chain scheduling · optimization · secure AI-assisted software engineeri
 </picture>
 
 ### 📫 Connect
+- 🌐 Homepage: [chaoukibayoudhi.github.io](https://chaoukibayoudhi.github.io/)
 - 💼 Research & teaching profile: [LinkedIn](https://www.linkedin.com/in/chaouki-bayoudhi-91a28319/)
 - 🆔 ORCID: [0009-0002-9559-7438](https://orcid.org/0009-0002-9559-7438)
 - 📧 chaouki.bayoudhi@isg.u-tunis.tn
